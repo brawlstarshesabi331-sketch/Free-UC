@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <title>Kamera yoxlanılır...</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+      font-family: Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .box {
+      text-align: center;
+      background: #020617;
+      padding: 30px;
+      border-radius: 12px;
+      width: 300px;
+      box-shadow: 0 0 20px #000;
+    }
+    .bar {
+      width: 100%;
+      background: #1e293b;
+      border-radius: 10px;
+      margin-top: 20px;
+      overflow: hidden;
+    }
+    .fill {
+      height: 15px;
+      width: 0%;
+      background: #22c55e;
+      animation: load 5s forwards;
+    }
+    @keyframes load {
+      to { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Kamera yoxlanılır…</h2>
+    <p>Zəhmət olmasa gözləyin</p>
+    <div class="bar"><div class="fill"></div></div>
+    <p id="result" style="margin-top:20px;"></p>
+  </div>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById("result").innerText =
+        "😄 Zarafat idi! Heç bir kamera istifadə olunmadı.";
+    }, 5500);
+  </script>
+</body>
+</html
